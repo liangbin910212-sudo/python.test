@@ -149,17 +149,19 @@
 # # print(content)
 # lines = file.readlines()
 # print(lines)
+    
 
 
-name = str(input("Enter first & last name separated by single space: "))
 
-def capitalized_name(name):
-    space = name.find(" ")
-    print(space)
-first_name = name[:space].capitalize()
+# name = str(input("Enter first & last name separated by single space: "))
 
-last_name = name[space + 1:].capitalize()
+# def capitalized_name(name):
+#     space = name.find(" ")
+#     print(space)
+# first_name = name[:space].capitalize()
 
-print(f"Hi {first_name} {last_name}")
+# last_name = name[space + 1:].capitalize()
+
+# print(f"Hi {first_name} {last_name}")
     
 
